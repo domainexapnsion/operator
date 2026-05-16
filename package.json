@@ -1,0 +1,29 @@
+{
+  "type": "module",
+  "name": "operator",
+  "version": "1.0.0",
+  "description": "This folder is the start of the Telegram/OpenClaw-style operator layer.",
+  "main": "telegramAdapter.js",
+  "scripts": {
+    "start": "node bot.js",
+    "setup": "node setup.js",
+    "test": "node --check bot.js && node --check db.js && node --check eventStore.js && node --check telegramAdapter.js && node --check agentBridge.js && node --check agents/Router.js && node --check agents/BodyExpert.js && node --check agents/ExecutionExpert.js && node --check agents/KnowledgeExpert.js && node --check agents/BehaviorExpert.js && node --check agents/EnvironmentExpert.js && node --check agents/GeneralAgent.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.15.2",
+    "bonjour-service": "^1.3.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "groq-sdk": "^1.1.2",
+    "morgan": "^1.10.1",
+    "openai": "^6.34.0",
+    "rivescript": "^2.2.0",
+    "sqlite3": "^6.0.1",
+    "telegraf": "^4.16.3"
+  }
+}

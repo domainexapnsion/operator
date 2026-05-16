@@ -1,0 +1,13 @@
+! version = 2.0
+
++ hello
+- Dizzi: I'm here. Gemini is offline, but I'm still processing signals.
+
++ add * water
+- <call>hydration_add <star></call>Dizzi: Logged <star> glasses of water.
+
++ workout *
+- <call>workout_log <star></call>Dizzi: Workout started. Focus on the metrics.
+
++ *
+- Dizzi: Brain is in fallback mode. I can log water, mood, and tasks, but complex chat is paused.
